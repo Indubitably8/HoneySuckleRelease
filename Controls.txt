@@ -1,0 +1,10 @@
+Controls:
+
+WASD - Move
+Space - Dash
+E - Inventory
+Shift - Map
+Left Click - Attack
+Right Click - Build
+1, 2, 3 - Select Weapon
+Scroll - Change recipe
